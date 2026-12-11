@@ -2,7 +2,7 @@
 
 Personal portfolio site for William Danes, Statistics & Data Science student at UCLA.
 
-**Live site:** https://YOUR-GITHUB-USERNAME.github.io/portfolio/
+**Live site:** https://wdanes-gif.github.io/portfolio/
 
 ## Contents
 
